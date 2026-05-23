@@ -1,0 +1,10 @@
+.vs/
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.VC.db
+*.opendb
+*.sln
+*.suo
